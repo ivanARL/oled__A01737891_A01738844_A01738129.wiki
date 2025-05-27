@@ -30,10 +30,7 @@ En esta práctica se busca explorar y comprobar el funcionamiento del protocolo 
 
 * Voltaje de operación del I2C: 3.3 V, compatible entre la Raspberry Pi y la pantalla OLED.
 
-* Dirección del dispositivo I2C: 0x3C (valor por defecto para pantallas OLED con chip SSD1306).
-
 * Límites de entrada del usuario: Longitud máxima de 50 caracteres para asegurar visibilidad en la pantalla sin desbordamiento.
 
-* Frecuencia de actualización: El contenido de la pantalla se actualiza cada vez que el usuario introduce un nuevo mensaje, sin necesidad de reiniciar el programa.
 
 
