@@ -18,8 +18,6 @@ En esta práctica se busca explorar y comprobar el funcionamiento del protocolo 
 
 1. Instalación de librerías: Se instalaron las librerías necesarias en el entorno Python de la Raspberry Pi, incluyendo adafruit-circuitpython-ssd1306 para el manejo del display y PIL para el renderizado de texto e imágenes.
 
-1. Inicialización del bus I2C: Mediante el módulo board y busio de CircuitPython, se configuró el canal I2C y se detectó la dirección de la pantalla OLED (comúnmente 0x3C).
-
 1. Despliegue de texto fijo: Se utilizó ImageDraw y ImageFont de PIL para crear una imagen en memoria con los nombres completos de los integrantes del equipo, la cual fue enviada y mostrada en la pantalla OLED.
 
 1. Entrada del usuario: Se habilitó una entrada por teclado desde la terminal (usando input()), permitiendo al usuario ingresar un mensaje de hasta 50 caracteres, que también fue renderizado y enviado a la pantalla OLED.
