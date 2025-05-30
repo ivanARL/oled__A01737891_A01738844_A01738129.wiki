@@ -150,6 +150,8 @@ Errores detectados y calibración:
 
 Durante el desarrollo de la práctica, surgió un inconveniente relacionado con la pantalla OLED, al ejecutar el código por primera vez, la pantalla no respondía, permanecía en negro y no mostraba el texto programado, pero después de verificar el código y las conexiones, se procedió a desconectar físicamente la pantalla OLED de los pines de la Raspberry Pi y luego volver a conectarla, asegurándose de que los cables I2C (SCL y SDA) estuvieran firmemente conectados, esta acción permitió que la pantalla se inicializara correctamente en los siguientes intentos.
 
+[Link de video prueba:](https://youtube.com/shorts/pW-eR5DAmA4)
+
 ## Conclusión:
 
 La implementación de este proyecto permitió poner en práctica el uso de una pantalla OLED controlada mediante la interfaz I2C en una Raspberry Pi, demostrando cómo es posible visualizar texto dinámicamente utilizando bibliotecas como busio, PIL y adafruit_ssd1306, se logró cumplir con los objetivos planteados, los cuales fueron mostrar un mensaje predeterminado y permitir al usuario introducir texto personalizado para desplegarlo en el dispositivo.
